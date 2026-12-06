@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -222,20 +222,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4be4d560f125b108",
+  "active": "0acdcb6894a7481e",
   "lastOpenFiles": [
-    "file:/home/eisenprogrammierer/Ozvering-Project/docs/ONBOARDING.md",
-    "file:/home/eisenprogrammierer/Ozvering-Project/docs/SOURCE_OF_TRUTH.md",
-    "file:/home/eisenprogrammierer/Ozvering-Project/SWOT_COMMERCIAL.md",
-    "file:/home/eisenprogrammierer/Ozvering-Project/docs/TODO.md",
     "file:/home/eisenprogrammierer/Ozvering-Project/docs/TECH_DEBT_MAP.md",
+    "file:/home/eisenprogrammierer/Ozvering-Project/docs/SOURCE_OF_TRUTH.md",
+    "file:/home/eisenprogrammierer/Ozvering-Project/docs/TODO.md",
+    "file:/home/eisenprogrammierer/Ozvering-Project/docs/WORLD_CORE_MODEL.md",
+    "file:/home/eisenprogrammierer/Ozvering-Project/docs/ONBOARDING.md",
+    "file:/home/eisenprogrammierer/Ozvering-Project/docs/AUTOMATA_CAMPAIGN.md",
+    "file:/home/eisenprogrammierer/Ozvering-Project/SWOT_COMMERCIAL.md",
     "file:/home/eisenprogrammierer/Ozvering-Project/SWOT_TECHNICAL.md",
     "file:/home/eisenprogrammierer/Ozvering-Project/docs/CHARACTER_ACTION_FLEXIBILITY_GAP.md",
     "file:/home/eisenprogrammierer/Ozvering-Project/docs/DIALOGUE_NLG.md",
     "file:/home/eisenprogrammierer/Ozvering-Project/docs/DATA_DRIVEN_CORE_PLAN.md",
     "file:/home/eisenprogrammierer/Ozvering-Project/docs/CHAT_STYLES_PLAN.md",
     "file:/home/eisenprogrammierer/Ozvering-Project/docs/SESSION_SUMMARY.md",
-    "file:/home/eisenprogrammierer/Ozvering-Project/docs/WORLD_CORE_MODEL.md",
     "file:/home/eisenprogrammierer/numpy_raw.md",
     "RU/Проекты/Проект стратегической игры/Наработки/Механика ресурсов и предприятий.md",
     "RU/Проекты/Проект стратегической игры/Наработки/Спецификация на JSON-конфиги.md",
@@ -250,7 +251,6 @@
     "RU/Проекты/Проект стратегической игры/Наработки/Ортогональность качественных характеристик.md",
     "RU/Личное/Заметки по проектам/Заметки по стратегии/Первый робастный сценарий.md",
     "RU/Личное/Заметки по проектам/Заметки по стратегии/Анализ роли игрока.md",
-    "RU/Проекты/Проект стратегической игры/Наработки/Формирование моделей данных.md",
     "От матрицы Лесли до цифровых двойников_ практические математические модели для стратегического планирования социа.pdf",
     "RU/Личное/Заметки по проектам/Заметки по стратегии",
     "RU/Личное/Заметки по проектам",

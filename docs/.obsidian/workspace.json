@@ -8,29 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "920b642a1c7bd2a1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/eisenprogrammierer/new_strategy/TODO.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "TODO"
-            }
-          },
-          {
             "id": "d1d8e1831bb7a4c7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:/home/eisenprogrammierer/new_strategy/TODO.md",
+                "file": "file:/home/eisenprogrammierer/new_strategy/KNOWLEDGE_BASE.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "TODO"
+              "title": "KNOWLEDGE_BASE"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"

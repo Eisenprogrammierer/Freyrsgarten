@@ -54,9 +54,26 @@
               "icon": "lucide-file",
               "title": "TODO"
             }
+          },
+          {
+            "id": "920b642a1c7bd2a1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/eisenprogrammierer/new_strategy/TODO.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "TODO"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -228,7 +245,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1ec3c4420b2f7469",
+  "active": "920b642a1c7bd2a1",
   "lastOpenFiles": [
     "file:/home/eisenprogrammierer/Ozvering-Project/docs/COGNITION.md",
     "file:/home/eisenprogrammierer/Ozvering-Project/docs/TODO.md",
